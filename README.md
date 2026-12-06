@@ -1,4 +1,5 @@
 # task-1
+let myName = "salma";
 let age = 19;
 let city = "alex";
 let monthlyGoal = "learn javascript basics and finish tasks";
